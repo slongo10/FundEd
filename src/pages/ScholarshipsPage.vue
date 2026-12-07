@@ -1,32 +1,10 @@
 <script setup>
 import { computed, ref } from 'vue'
-
+import { scholarships as scholarshipData } from '../data/scholarships.js'
 const searchQuery = ref('')
 const selectedType = ref('All')
 
-const scholarships = ref([
-  {
-    id: 1,
-    name: 'Academic Excellence Scholarship',
-    amount: 5000,
-    deadline: 'December 15, 2026',
-    type: 'Scholarship',
-  },
-  {
-    id: 2,
-    name: 'Future Leaders Grant',
-    amount: 2500,
-    deadline: 'January 20, 2027',
-    type: 'Grant',
-  },
-  {
-    id: 3,
-    name: 'STEM Student Scholarship',
-    amount: 3000,
-    deadline: 'February 10, 2027',
-    type: 'Scholarship',
-  },
-])
+const scholarships = ref(scholarshipData)
 
 const filteredScholarships = computed(() => {
   return scholarships.value.filter((scholarship) => {

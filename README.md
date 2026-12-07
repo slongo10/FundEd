@@ -1,5 +1,64 @@
-# Vue 3 + Vite
+# FundEd – Scholarship Tracker
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Project Overview
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+FundEd is a web application designed to help students
+discover scholarships and grants, track their applications,
+and stay organized with important deadlines.
+
+## Features
+
+- Browse scholarships and grants.
+- Search and filter available opportunities.
+- View scholarship details and eligibility requirements.
+- Track applications and update their status.
+- View upcoming deadlines in chronological order.
+- Calculate awarded scholarship funding.
+- Save application data using localStorage.
+- Responsive navigation for mobile and desktop devices.
+
+## Technologies Used
+
+- Vue 3
+- Vue Router
+- JavaScript
+- Tailwind CSS
+- Vite
+- LocalStorage
+- GitHub
+- Cloudflare Pages
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/slongo10/FundEd.git
+cd FundEd
+npm install
+npm run dev
+```
+
+Open http://localhost:5173/ in your browser.
+
+## Improvements Since Milestone 2
+
+- Centralized scholarship data into a shared JavaScript file.
+- Improved deadline sorting.
+- Removed expired deadlines from the upcoming deadlines section.
+- Added a collapsible mobile navigation menu.
+- Improved navigation for smaller screens.
+
+## Live Application
+
+https://funded-oxh.pages.dev/
+
+## Developer
+
+Sabastian Longoria
+
+South Texas College
+
+CITP-4316 – Advanced Web Design
+
+Fall 2026

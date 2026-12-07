@@ -20,7 +20,15 @@ const awardedAmount = computed(() =>
     .reduce((total, app) => total + Number(app.amount || 0), 0),
 )
 
-const upcoming = computed(() => applications.value.filter((app) => app.deadline).slice(0, 3))
+const upcoming = computed(() => {
+  const today = new Date()
+  today.setHours(0, 0, 0, 0)
+
+  return applications.value
+    .filter((app) => app.deadline && new Date(app.deadline) >= today)
+    .sort((a, b) => new Date(a.deadline) - new Date(b.deadline))
+    .slice(0, 3)
+})
 
 const progress = computed(() => {
   if (!totalApplications.value) return 0
